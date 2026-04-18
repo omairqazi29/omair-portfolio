@@ -38,7 +38,7 @@ const projects = [
     subtitle: "ML-Powered Security Research",
     description: "Comparative study of ML algorithms for identifying cyber threats in dynamic cloud environments, achieving 97%+ accuracy in detection benchmarks.",
     tech: ["Machine Learning", "Python", "Cloud Security"],
-    link: "https://scholar.google.com/citations?user=v_v_v_v_v_v_v",
+    link: "https://github.com/omairqazi29",
     diagram: "intrusion",
     icon: <Activity size={18} />
   }

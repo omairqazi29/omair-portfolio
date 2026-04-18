@@ -43,11 +43,12 @@ const experiences = [
     company: "Oasis Windows",
     role: "Software Developer",
     period: "May 2023 – Apr 2024",
-    logo: "/logos/vibeops.png", // Using VibeOps as a placeholder for visual balance if Oasis is unavailable
+    logo: "/logos/oasis.png",
     description: [
-      "Designed a Java-based energy labeling pipeline processing 5,000+ window specifications monthly.",
-      "Developed a Spring Boot REST API handling 10,000+ daily requests with 99.9% uptime.",
-      "Cut AWS infrastructure costs by 22% by containerizing microservices with Docker."
+      "Designed a Java-based energy labeling pipeline processing 5,000+ window specifications monthly, automating NRCan compliance.",
+      "Developed a Spring Boot REST API handling 10,000+ daily requests with 99.9% uptime for energy efficiency metrics retrieval.",
+      "Optimized file processing latency by 40% using Graphics2D batch rendering and OpenCSV streaming.",
+      "Cut AWS infrastructure costs by 22% and achieved 100% test coverage using TDD and JUnit 5."
     ]
   }
 ];

@@ -36,7 +36,7 @@ const Hero = () => {
             </h1>
 
             <p className="text-xl md:text-2xl text-foreground/70 max-w-2xl mb-12 font-light leading-relaxed">
-              Co-Founder & Head of Engineering at <span className="text-foreground font-medium">VibeOps</span>. Specialist in AI Automation and High-Scale E-commerce Infrastructure.
+              Co-Founder & Head of Engineering at <span className="text-foreground font-medium">VibeOps</span>. Recognized as an <span className="text-foreground font-medium">Individual of Extraordinary Ability (EB-1A)</span> by the US Government for breakthroughs in AI Automation and High-Scale Infrastructure.
             </p>
 
             <div className="flex flex-wrap gap-6 items-center">
@@ -57,7 +57,15 @@ const Hero = () => {
                   href="#projects"
                   className="px-6 py-3 rounded-lg bg-foreground text-background hover:opacity-90 transition-all font-bold text-sm flex items-center gap-2"
                 >
-                  View Research & Projects <ArrowRight size={16} />
+                  View Systems <ArrowRight size={16} />
+                </a>
+                <a 
+                  href="/assets/Qazi_Omair_Ahmed_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-6 py-3 rounded-lg bg-white/5 border border-white/10 hover:bg-white/10 transition-all font-bold text-sm flex items-center gap-2"
+                >
+                  Download Dossier
                 </a>
               </div>
             </div>
