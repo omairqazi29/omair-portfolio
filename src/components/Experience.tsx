@@ -16,7 +16,7 @@ const experiences = [
     ]
   },
   {
-    company: "Fazper, LLC",
+    company: "Fazper LLC",
     role: "Founder",
     period: "Oct 2020 – Present",
     logo: "/logos/fazper.png",

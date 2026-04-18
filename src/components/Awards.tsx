@@ -80,7 +80,7 @@ const Awards = () => {
               className="group p-8 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-blue-500/30 hover:bg-white/[0.04] transition-all flex flex-col h-full"
             >
               <div className="flex justify-between items-start mb-6">
-                <div className={`h-10 w-auto flex items-center ${item.invert ? 'invert brightness-0' : ''} grayscale group-hover:grayscale-0 transition-all duration-500`}>
+                <div className={`h-10 w-auto flex items-center ${(item as any).invert ? 'invert' : ''} grayscale group-hover:grayscale-0 transition-all duration-500`}>
                   <img 
                     src={item.logo} 
                     alt={item.title}
@@ -90,6 +90,7 @@ const Awards = () => {
                     }}
                   />
                 </div>
+
                 {item.link && (
                   <a href={item.link} target="_blank" rel="noopener noreferrer" className="text-foreground/20 hover:text-blue-400 transition-colors">
                     <ExternalLink size={18} />
